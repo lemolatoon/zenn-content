@@ -3,7 +3,7 @@ title: "VRChat向けにコンパイルするOpenCL / ONNX / Tritonコンパイ�
 emoji: "🍜"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["VRChat", "MLIR", "OpenCL", "ONNX", "Triton"]
-published: false
+published: true
 ---
 
 この記事は、[KCS アドベントカレンダー](https://qiita.com/advent-calendar/2026/kcs) 17 日目の記事です。
